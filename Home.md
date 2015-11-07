@@ -13,4 +13,8 @@ Conduct a decision analysis model using R and Rattle to answer the research ques
 
 ##Data Set##
 [Team Statistics](https://drive.google.com/file/d/0B97IoIGLREaEdk9hc0U2cy1uVXM/view?usp=sharing)
+
 Source: [Custom Export from FanGraphs.com](http://www.fangraphs.com)
+
+##Decision Model##
+![PostSeason Decision Model](http://i.imgur.com/NyP0ZLI.png)
